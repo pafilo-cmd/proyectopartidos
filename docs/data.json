@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T12:54:12+01:00",
+ "generado": "2026-11-28T21:11:38+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,33 +175,6 @@
  },
  "partidos": [
   {
-   "id": "2026-11-28-rea-ray",
-   "fecha": "2026-11-28T14:00:00+01:00",
-   "local": "Real Betis",
-   "visitante": "Rayo Vallecano",
-   "canales": [
-    "laliga"
-   ],
-   "fuentes": [
-    "movistar",
-    "thesportsdb"
-   ],
-   "estado": "probable"
-  },
-  {
-   "id": "2026-11-28-mal-ath",
-   "fecha": "2026-11-28T16:15:00+01:00",
-   "local": "Málaga",
-   "visitante": "Athletic Club",
-   "canales": [
-    "dazn"
-   ],
-   "fuentes": [
-    "movistar"
-   ],
-   "estado": "probable"
-  },
-  {
    "id": "2026-11-28-elc-atl",
    "fecha": "2026-11-28T18:30:00+01:00",
    "local": "Elche",
@@ -237,7 +210,8 @@
     "dazn"
    ],
    "fuentes": [
-    "movistar"
+    "movistar",
+    "thesportsdb"
    ],
    "estado": "probable"
   },
