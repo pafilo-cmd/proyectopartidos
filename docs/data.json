@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T13:02:20+01:00",
+ "generado": "2026-11-29T21:37:16+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,47 +175,6 @@
  },
  "partidos": [
   {
-   "id": "2026-11-29-val-osa",
-   "fecha": "2026-11-29T14:00:00+01:00",
-   "local": "Valencia",
-   "visitante": "Osasuna",
-   "canales": [
-    "dazn"
-   ],
-   "fuentes": [
-    "movistar",
-    "thesportsdb"
-   ],
-   "estado": "probable"
-  },
-  {
-   "id": "2026-11-29-dep-bar",
-   "fecha": "2026-11-29T16:15:00+01:00",
-   "local": "Deportivo",
-   "visitante": "Barcelona",
-   "canales": [
-    "laliga"
-   ],
-   "fuentes": [
-    "movistar"
-   ],
-   "estado": "probable"
-  },
-  {
-   "id": "2026-11-29-cel-vil",
-   "fecha": "2026-11-29T18:30:00+01:00",
-   "local": "Celta",
-   "visitante": "Villarreal",
-   "canales": [
-    "laliga"
-   ],
-   "fuentes": [
-    "comuniate",
-    "movistar"
-   ],
-   "estado": "confirmado"
-  },
-  {
    "id": "2026-11-29-rea-sev",
    "fecha": "2026-11-29T21:00:00+01:00",
    "local": "Real Sociedad",
@@ -237,9 +196,10 @@
     "dazn"
    ],
    "fuentes": [
-    "movistar"
+    "movistar",
+    "thesportsdb"
    ],
-   "estado": "probable"
+   "estado": "confirmado"
   }
  ],
  "avisos": []
