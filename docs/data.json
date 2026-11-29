@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T21:11:38+01:00",
+ "generado": "2026-11-29T03:09:39+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -174,33 +174,6 @@
   }
  },
  "partidos": [
-  {
-   "id": "2026-11-28-elc-atl",
-   "fecha": "2026-11-28T18:30:00+01:00",
-   "local": "Elche",
-   "visitante": "Atlético de Madrid",
-   "canales": [
-    "laliga",
-    "mplus"
-   ],
-   "fuentes": [
-    "movistar"
-   ],
-   "estado": "probable"
-  },
-  {
-   "id": "2026-11-28-rea-ala",
-   "fecha": "2026-11-28T21:00:00+01:00",
-   "local": "Real Madrid",
-   "visitante": "Alavés",
-   "canales": [
-    "laliga"
-   ],
-   "fuentes": [
-    "movistar"
-   ],
-   "estado": "probable"
-  },
   {
    "id": "2026-11-29-val-osa",
    "fecha": "2026-11-29T14:00:00+01:00",
