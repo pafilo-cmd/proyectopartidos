@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T21:37:16+01:00",
+ "generado": "2026-11-30T03:44:30+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -174,19 +174,6 @@
   }
  },
  "partidos": [
-  {
-   "id": "2026-11-29-rea-sev",
-   "fecha": "2026-11-29T21:00:00+01:00",
-   "local": "Real Sociedad",
-   "visitante": "Sevilla",
-   "canales": [
-    "laliga"
-   ],
-   "fuentes": [
-    "movistar"
-   ],
-   "estado": "probable"
-  },
   {
    "id": "2026-11-30-esp-get",
    "fecha": "2026-11-30T21:00:00+01:00",
