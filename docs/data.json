@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T14:50:06+01:00",
+ "generado": "2026-12-01T06:50:40+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,18 +175,15 @@
  },
  "partidos": [
   {
-   "id": "2026-11-30-esp-get",
-   "fecha": "2026-11-30T21:00:00+01:00",
-   "local": "Espanyol",
-   "visitante": "Getafe",
-   "canales": [
-    "dazn"
-   ],
+   "id": "2026-12-02-rea-rea",
+   "fecha": "2026-12-02T19:00:00+01:00",
+   "local": "Real Sociedad",
+   "visitante": "Real Madrid",
+   "canales": [],
    "fuentes": [
-    "movistar",
     "thesportsdb"
    ],
-   "estado": "confirmado"
+   "estado": "sin canal"
   }
  ],
  "avisos": []
