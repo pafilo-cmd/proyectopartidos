@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T03:46:00+01:00",
+ "generado": "2026-12-03T03:28:16+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,10 +175,10 @@
  },
  "partidos": [
   {
-   "id": "2026-12-02-rea-rea",
-   "fecha": "2026-12-02T19:00:00+01:00",
-   "local": "Real Sociedad",
-   "visitante": "Real Madrid",
+   "id": "2026-12-04-ala-esp",
+   "fecha": "2026-12-04T21:00:00+01:00",
+   "local": "Alavés",
+   "visitante": "Espanyol",
    "canales": [],
    "fuentes": [
     "thesportsdb"
