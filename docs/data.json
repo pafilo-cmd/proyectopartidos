@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T08:55:16+01:00",
+ "generado": "2026-12-05T19:04:12+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,10 +175,10 @@
  },
  "partidos": [
   {
-   "id": "2026-12-05-rac-dep",
-   "fecha": "2026-12-05T14:00:00+01:00",
-   "local": "Racing de Santander",
-   "visitante": "Deportivo de A Coruña",
+   "id": "2026-12-05-bar-cel",
+   "fecha": "2026-12-05T21:00:00+01:00",
+   "local": "Barcelona",
+   "visitante": "Celta",
    "canales": [],
    "fuentes": [
     "thesportsdb"
