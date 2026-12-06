@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T08:40:53+01:00",
+ "generado": "2026-12-06T18:56:25+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,10 +175,10 @@
  },
  "partidos": [
   {
-   "id": "2026-12-06-osa-elc",
-   "fecha": "2026-12-06T14:00:00+01:00",
-   "local": "Osasuna",
-   "visitante": "Elche",
+   "id": "2026-12-06-atl-rea",
+   "fecha": "2026-12-06T21:00:00+01:00",
+   "local": "Atlético de Madrid",
+   "visitante": "Real Betis",
    "canales": [],
    "fuentes": [
     "thesportsdb"
