@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T20:26:45+01:00",
+ "generado": "2026-12-06T01:10:15+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,10 +175,10 @@
  },
  "partidos": [
   {
-   "id": "2026-12-05-bar-cel",
-   "fecha": "2026-12-05T21:00:00+01:00",
-   "local": "Barcelona",
-   "visitante": "Celta",
+   "id": "2026-12-06-osa-elc",
+   "fecha": "2026-12-06T14:00:00+01:00",
+   "local": "Osasuna",
+   "visitante": "Elche",
    "canales": [],
    "fuentes": [
     "thesportsdb"
