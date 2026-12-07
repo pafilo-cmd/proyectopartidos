@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T18:56:25+01:00",
+ "generado": "2026-12-07T01:18:38+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,10 +175,10 @@
  },
  "partidos": [
   {
-   "id": "2026-12-06-atl-rea",
-   "fecha": "2026-12-06T21:00:00+01:00",
-   "local": "Atlético de Madrid",
-   "visitante": "Real Betis",
+   "id": "2026-12-07-sev-mal",
+   "fecha": "2026-12-07T21:00:00+01:00",
+   "local": "Sevilla",
+   "visitante": "Málaga",
    "canales": [],
    "fuentes": [
     "thesportsdb"
