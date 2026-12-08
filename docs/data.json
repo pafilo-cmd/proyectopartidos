@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T14:37:49+01:00",
+ "generado": "2026-12-08T05:26:29+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,15 +175,17 @@
  },
  "partidos": [
   {
-   "id": "2026-12-07-sev-mal",
-   "fecha": "2026-12-07T21:00:00+01:00",
-   "local": "Sevilla",
-   "visitante": "Málaga",
-   "canales": [],
+   "id": "2026-12-09-ray-ath",
+   "fecha": "2026-12-09T20:00:00+01:00",
+   "local": "Rayo Vallecano",
+   "visitante": "Athletic Club",
+   "canales": [
+    "dazn"
+   ],
    "fuentes": [
     "thesportsdb"
    ],
-   "estado": "sin canal"
+   "estado": "probable"
   }
  ],
  "avisos": []
