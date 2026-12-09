@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T06:51:48+01:00",
+ "generado": "2026-12-09T22:11:14+01:00",
  "plataformas": [
   {
    "id": "mfibra",
@@ -175,17 +175,15 @@
  },
  "partidos": [
   {
-   "id": "2026-12-09-ray-ath",
-   "fecha": "2026-12-09T20:00:00+01:00",
-   "local": "Rayo Vallecano",
-   "visitante": "Athletic Club",
-   "canales": [
-    "dazn"
-   ],
+   "id": "2026-12-11-elc-sev",
+   "fecha": "2026-12-11T21:00:00+01:00",
+   "local": "Elche",
+   "visitante": "Sevilla",
+   "canales": [],
    "fuentes": [
     "thesportsdb"
    ],
-   "estado": "probable"
+   "estado": "sin canal"
   }
  ],
  "avisos": []
